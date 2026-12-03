@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  experiments:
+    name: experiments run clean (isolated, stdlib only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: E1 — sieve and primality
+        run: python3 experiments/sieve_and_primality/sieve_and_primality.py
+      - name: E2 — records table renders
+        run: python3 experiments/records_table/records_table.py
+      - name: Static page present
+        run: test -s site/index.html
