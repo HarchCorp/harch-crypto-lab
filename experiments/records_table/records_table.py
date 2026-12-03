@@ -31,8 +31,12 @@ def main():
     for i in range(1, len(RECORDS)):
         dy = years[i] - years[i - 1]
         db = bits[i] - bits[i - 1]
-        print("step %d: %+d bits over %d years (%.1f bits/yr)"
-              % (i, db, dy, db / dy if dy else 0.0))
+        if dy:
+            print("step %d: %+d bits over %d years (%.1f bits/yr)"
+                  % (i, db, dy, db / dy))
+        else:
+            print("step %d: %+d bits within the same year (rate undefined)"
+                  % (i, db))
     print("\nextrapolating this curve is an EXTRAPOLATION — see research note 02")
     print("for what it does and does not license. Record data: public sources.")
 
