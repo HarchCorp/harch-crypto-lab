@@ -37,7 +37,7 @@ Reading of the curve, stated carefully:
 - 829 bits is the **published general-composite record** as of this note.
   Anything about unpublished capabilities is speculation, and we do not
   speculate.
-- The record grew ~66 bits in the 11 years between RSA-768 and RSA-250 —
+- The record grew ~61 bits in the 11 years between RSA-768 and RSA-250 —
   consistent with engineering progress on a fixed algorithm family, not
   with an algorithmic break.
 - Extrapolating that curve to 1024 bits puts it within reach of
