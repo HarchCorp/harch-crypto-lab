@@ -3,6 +3,7 @@
 ## Status
 
 Healthy — audited end-to-end on 2026-12-04; experiments verified mathematically correct, one arithmetic error fixed in note 02, all changes pushed to `origin/main` (last updated 2026-12-04).
+**2026-12-06: the Vercel project exists (founder imported the repo) but served 404 at `/` — the whole repo root was served as static root, so the page only resolved at `/site/index.html`. Fixed at repo level: `vercel.json` added at the repository root — `outputDirectory: site` encodes in code the runbook's « Output Directory: site, no build command », plus ecosystem-standard security headers. Production domain `lab.harchsecurity.tech` still unassigned (DNS ready, project must claim it — owner dashboard action).**
 
 ## What the project is
 
@@ -66,6 +67,10 @@ charter, `charter/CHARTER.md` rule 4).
   fetch-verified from the sandbox (internal consistency only).
 
 ## Work completed this session
+
+1. `deploy(racine) : vercel.json — outputDirectory « site » codé en dur dans le dépôt ; corrige le 404 racine du projet Vercel (la page ne se servait qu'à /site/index.html) ; en-têtes de sécurité alignés sur l'écosystème (nosniff, Referrer-Policy, X-Frame-Options) ; état consigné ici.` — 2026-12-06. Experiments E1/E2 re-run locally (exit 0) before push.
+
+### Previous session (2026-12-04)
 
 1. `38c61ecaf52bee812bada58becd3d8f3ac34880b` — `fix(note-02) : corrige ~66
    bits en ~61 bits (RSA-768 à RSA-250)`. Provable arithmetic error in
