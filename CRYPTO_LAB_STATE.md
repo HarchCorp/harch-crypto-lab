@@ -68,7 +68,8 @@ charter, `charter/CHARTER.md` rule 4).
 
 ## Work completed this session
 
-1. `deploy(racine) : vercel.json — outputDirectory « site » codé en dur dans le dépôt ; corrige le 404 racine du projet Vercel (la page ne se servait qu'à /site/index.html) ; en-têtes de sécurité alignés sur l'écosystème (nosniff, Referrer-Policy, X-Frame-Options) ; état consigné ici.` — 2026-12-06. Experiments E1/E2 re-run locally (exit 0) before push.
+1. `fix(hero mobile) : padding horizontal 1.25rem rétabli sur .hero (le shorthand « padding:5rem 0 3.5rem » écrasait celui de .wrap à spécificité égale) — mesuré en production : h1 à x=0 sur 375px, texte collé au bord ; vérifié post-fix : gouttière 20px.` — 2026-12-06.
+2. `deploy(racine) : vercel.json — outputDirectory « site » codé en dur dans le dépôt ; corrige le 404 racine du projet Vercel (la page ne se servait qu'à /site/index.html) ; en-têtes de sécurité alignés sur l'écosystème (nosniff, Referrer-Policy, X-Frame-Options) ; état consigné ici.` — 2026-12-06. Experiments E1/E2 re-run locally (exit 0) before push.
 
 ### Previous session (2026-12-04)
 
