@@ -3,6 +3,8 @@
 ## Status
 
 Healthy — audited end-to-end on 2026-12-04; experiments verified mathematically correct, one arithmetic error fixed in note 02, all changes pushed to `origin/main` (last updated 2026-12-04).
+**2026-12-06 (session 11 — bridge to the rebuilt knowledge center): the lab now links the published knowledge center.** The corporate site's post-quantum knowledge center (destroyed with the unpushed sessions-8-10 work by a sandbox recycle, rebuilt this session as chantier 54 — 13 pages x EN/FR at `/pqc`) includes a tutorial page, "A post-quantum TLS lab you can run this week", that cites this repository as the branch's experiment home. The ecosystem footer now points back at it: "The knowledge center - run the TLS lab yourself" -> harchsecurity.tech/en/pqc/tutorial (verified live 200 before the link shipped). One line, one link, no other change - the charter separation holds (no code shared, no product claims).
+
 **2026-12-06: the Vercel project exists (founder imported the repo) but served 404 at `/` — the whole repo root was served as static root, so the page only resolved at `/site/index.html`. Fixed at repo level: `vercel.json` added at the repository root — `outputDirectory: site` encodes in code the runbook's « Output Directory: site, no build command », plus ecosystem-standard security headers. Production domain `lab.harchsecurity.tech` still unassigned (DNS ready, project must claim it — owner dashboard action).**
 
 ## What the project is
